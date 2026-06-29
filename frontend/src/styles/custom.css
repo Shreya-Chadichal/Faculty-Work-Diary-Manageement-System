@@ -1,0 +1,55 @@
+body {
+  background: linear-gradient(135deg, #141e30, #243b55);
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+}
+
+/* Card Styling */
+.card {
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Table Styling */
+.table {
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+}
+
+.table th {
+  background: #1f2937;
+  color: white;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+/* Hover effect */
+.table tbody tr:hover {
+  background: #f1f5f9;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Button */
+.btn-primary {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border: none;
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+/* Inputs */
+input, textarea {
+  border-radius: 10px !important;
+}
+
+/* Headings */
+h3, h4 {
+  font-weight: 600;
+}

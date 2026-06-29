@@ -23,7 +23,7 @@ function HODDashboard({ user }) {
   const fetchLeaves = () => {
 
     axios.get(
-      'http://localhost:5000/api/leave'
+      'https://faculty-work-diary-management-system.onrender.com/api/leave'
     )
 
     .then((res) => {
@@ -45,7 +45,7 @@ function HODDashboard({ user }) {
   const fetchFaculty = () => {
 
     axios.get(
-      'http://localhost:5000/api/hod/faculty'
+      'https://faculty-work-diary-management-system.onrender.com/api/hod/faculty'
     )
 
     .then((res) => {
@@ -67,7 +67,7 @@ function HODDashboard({ user }) {
   const fetchSubjects = () => {
 
     axios.get(
-      'http://localhost:5000/api/hod/subjects'
+      'https://faculty-work-diary-management-system.onrender.com/api/hod/subjects'
     )
 
     .then((res) => {
@@ -96,7 +96,7 @@ function HODDashboard({ user }) {
     }
 
     axios.post(
-      'http://localhost:5000/api/hod/assign-subject',
+      'https://faculty-work-diary-management-system.onrender.com/api/hod/assign-subject',
       {
         faculty_id: facultyId,
         subject_id: subjectId,
@@ -129,7 +129,7 @@ function HODDashboard({ user }) {
   const approve = (id) => {
 
     axios.put(
-      `http://localhost:5000/api/leave/approve/${id}`
+      `https://faculty-work-diary-management-system.onrender.com/api/leave/approve/${id}`
     )
 
     .then(() => {
@@ -147,7 +147,7 @@ function HODDashboard({ user }) {
   const reject = (id) => {
 
     axios.put(
-      `http://localhost:5000/api/leave/reject/${id}`
+      `https://faculty-work-diary-management-system.onrender.com/api/leave/reject/${id}`
     )
 
     .then(() => {

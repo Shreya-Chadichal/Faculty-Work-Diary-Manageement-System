@@ -24,23 +24,23 @@ function PrincipalDashboard({ user }) {
     try {
 
       const facultyRes = await axios.get(
-        'http://localhost:5000/api/principal/faculty'
+        'https://faculty-work-diary-management-system.onrender.com/api/principal/faculty'
       );
 
       const deptRes = await axios.get(
-        'http://localhost:5000/api/principal/departments'
+        'https://faculty-work-diary-management-system.onrender.com/api/principal/departments'
       );
 
       const leaveRes = await axios.get(
-        'http://localhost:5000/api/principal/leaves'
+        'https://faculty-work-diary-management-system.onrender.com/api/principal/leaves'
       );
 
       const statsRes = await axios.get(
-        'http://localhost:5000/api/principal/stats'
+        'https://faculty-work-diary-management-system.onrender.com/api/principal/stats'
       );
 
       const principalRes = await axios.get(
-        'http://localhost:5000/api/principal/principal-profile'
+        'https://faculty-work-diary-management-system.onrender.com/api/principal/principal-profile'
       );
 
       setFaculty(facultyRes.data);

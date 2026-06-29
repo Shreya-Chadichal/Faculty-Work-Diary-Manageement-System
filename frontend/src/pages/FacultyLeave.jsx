@@ -9,7 +9,6 @@ const [date,setDate]=useState('');
 const [reason,setReason]=useState('');
 
 
-
 const applyLeave=()=>{
 
 if(!user){
@@ -19,10 +18,9 @@ alert("User missing");
 return;
 
 }
-
 axios.post(
 
-'http://localhost:5000/api/leave/apply',
+'https://faculty-work-diary-management-system.onrender.com/api/leave/apply',
 
 {
 

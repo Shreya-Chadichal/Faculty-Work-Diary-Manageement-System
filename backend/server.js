@@ -6,24 +6,11 @@ const app = express();
 
 // ================= MIDDLEWARE =================
 
-app.use(cors({
-    origin: '*',
-    methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
-    allowedHeaders: ['Content-Type', 'Authorization']
-}));
-
-app.options('*', cors());
+app.use(cors());
 
 app.use(express.json());
 
-// ================= REQUEST LOGGER =================
-
-app.use((req, res, next) => {
-    console.log(`${req.method} ${req.originalUrl}`);
-    next();
-});
-
-// ================= ROUTES IMPORT =================
+// ================= ROUTES =================
 
 const authRoutes = require('./routes/authRoutes');
 const timetableRoutes = require('./routes/timetableRoutes');
@@ -33,8 +20,6 @@ const hodRoutes = require('./routes/hodRoutes');
 const profileRoutes = require('./routes/profileRoutes');
 const principalRoutes = require('./routes/principalRoutes');
 
-// ================= ROUTES USE =================
-
 app.use('/api/auth', authRoutes);
 app.use('/api/timetable', timetableRoutes);
 app.use('/api/workdiary', workDiaryRoutes);
@@ -43,26 +28,17 @@ app.use('/api/principal', principalRoutes);
 app.use('/api/hod', hodRoutes);
 app.use('/api/profile', profileRoutes);
 
-// ================= TEST ROUTES =================
+// ================= TEST =================
 
 app.get('/', (req, res) => {
     res.send("Server running successfully 🚀");
 });
 
 app.get('/hello', (req, res) => {
-    res.send("Hello API 🚀");
+    res.send("Hello");
 });
 
-// ================= 404 HANDLER =================
-
-app.use((req, res) => {
-    console.log("404 Route:", req.method, req.originalUrl);
-    res.status(404).json({
-        message: "Route Not Found"
-    });
-});
-
-// ================= START SERVER =================
+// ================= PORT =================
 
 const PORT = process.env.PORT || 5000;
 

@@ -13,7 +13,7 @@ function Dashboard({ user }) {
     if (!user) return;
 
     axios
-      .get(`https://faculty-work-diary-management-system.onrender.com/api/timetable/${user.id}`)
+      .get(`https://faculty-work-diary-manageement-system.onrender.com/api/timetable/${user.id}`)
       .then((res) => setTimetable(res.data))
       .catch((err) => console.log(err));
 
@@ -269,7 +269,7 @@ Work Done Statement
 
       axios.post(
 
-        'https://faculty-work-diary-management-system.onrender.com/api/workdiary/save',
+        'https://faculty-work-diary-manageement-system.onrender.com/api/workdiary/save',
 
         {
           timetable_id: row.id,

@@ -20,7 +20,7 @@ return;
 }
 axios.post(
 
-'https://faculty-work-diary-management-system.onrender.com/api/leave/apply',
+'https://faculty-work-diary-manageement-system.onrender.com/api/leave/apply',
 
 {
 

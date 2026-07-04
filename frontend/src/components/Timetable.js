@@ -7,7 +7,7 @@ function Timetable({ facultyId }) {
   const [selectedClass, setSelectedClass] = useState(null);
 
   useEffect(() => {
-    axios.get('https://faculty-work-diary-management-system.onrender.com/api/timetable')
+    axios.get('https://faculty-work-diary-manageement-system.onrender.com/api/timetable')
       .then(res => {
         const filtered = res.data
           .filter(item => item.faculty_id === facultyId)

@@ -37,7 +37,7 @@ function Register() {
 
       await axios.post(
 
-        'https://faculty-work-diary-management-system.onrender.com/api/auth/register',
+        'https://faculty-work-diary-manageement-system.onrender.com/api/auth/register',
 
         {
           name,

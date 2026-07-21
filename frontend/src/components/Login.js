@@ -118,8 +118,8 @@ function Login({ setUser }) {
 
         <div
           style={{
-            width: "1100px",
-            height: "520px",
+            width: "95vw",
+            height: "90",
             background: "white",
             borderRadius: "20px",
             overflow: "hidden",

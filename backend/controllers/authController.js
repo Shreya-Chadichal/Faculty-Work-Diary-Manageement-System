@@ -3,7 +3,6 @@ const pool = require('../config/db');
 // ================= LOGIN =================
 
 exports.login = async (req, res) => {
-    console.log("LOGIN REQUEST:", req.body);
   try {
 
     const { email, password, role } = req.body;
@@ -28,7 +27,6 @@ exports.login = async (req, res) => {
     }
 
     const user = result.rows[0];
-        console.log("USER FOUND:", user);
     if (
       user.role.toLowerCase() !==
       role.toLowerCase()

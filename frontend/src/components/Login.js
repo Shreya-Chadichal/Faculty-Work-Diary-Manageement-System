@@ -22,7 +22,7 @@ function Login({ setUser }) {
     try {
 
       const res = await axios.post(
-        'https://faculty-work-diary-manageement-system.onrender.com/api/auth/login',
+        '/api/auth/login',
         {
           email,
           password,
@@ -82,7 +82,7 @@ function Login({ setUser }) {
           <h1
             style={{
               margin: 0,
-              color: "#3A3A3A",
+              color: "#0e0d0dff",
               fontSize: "32px",
               fontWeight: "700"
             }}
@@ -118,8 +118,8 @@ function Login({ setUser }) {
 
         <div
           style={{
-            width: "95vw",
-            height: "90",
+            width: "1100px",
+            height: "520px",
             background: "white",
             borderRadius: "20px",
             overflow: "hidden",

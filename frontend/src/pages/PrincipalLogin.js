@@ -11,7 +11,7 @@ function PrincipalLogin({ setUser }) {
     try {
 
       const res = await axios.post(
-        'https://faculty-work-diary-manageement-system.onrender.com/api/auth/login',
+        '/api/auth/login',
         {
           email,
           password,

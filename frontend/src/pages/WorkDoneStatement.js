@@ -10,7 +10,7 @@ function WorkDoneStatement({ user }) {
     if (user) {
 
       axios
-        .get(`https://faculty-work-diary-manageement-system.onrender.com/api/workdiary/faculty/${user.id}`)
+        .get(`/api/workdiary/faculty/${user.id}`)
         .then((res) => {
           setEntries(res.data);
         })

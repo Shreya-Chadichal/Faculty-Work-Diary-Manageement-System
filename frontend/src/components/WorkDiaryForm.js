@@ -9,7 +9,7 @@ function WorkDiaryForm({ selectedClass, onSave }) {
 
   const handleSubmit = async () => {
     try {
-      const res = await axios.post('https://faculty-work-diary-manageement-system.onrender.com/api/workdiary/add', {
+      const res = await axios.post('/api/workdiary/add', {
         faculty_id: selectedClass.faculty_id,
         date: new Date(),
         time: selectedClass.start_time,

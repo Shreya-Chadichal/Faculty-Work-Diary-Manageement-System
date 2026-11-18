@@ -10,7 +10,7 @@ const approve=(id)=>{
 
 axios.put(
 
-`https://faculty-work-diary-manageement-system.onrender.com/api/leave/approve/${id}`
+`/api/leave/approve/${id}`
 
 )
 
@@ -34,7 +34,7 @@ const reject=(id)=>{
 
 axios.put(
 
-`https://faculty-work-diary-manageement-system.onrender.com/api/leave/reject/${id}`
+`/api/leave/reject/${id}`
 
 )
 
